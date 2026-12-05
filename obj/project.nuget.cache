@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "lLA3IqDNSjw=",
+  "success": true,
+  "projectFilePath": "E:\\SourceFiles\\Project\\PyPack\\PyPack.vbproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MsintX\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.22000.57\\microsoft.windows.sdk.net.ref.10.0.22000.57.nupkg.sha512"
+  ],
+  "logs": []
+}
