@@ -1,3 +1,4 @@
+> 注意：本README由AI编写，你们开发者叔叔实在是太懒了懒得写README
 # PyPack
 
 一个简单的 Windows 桌面工具，用来把 Python 脚本打包成独立的 `.exe` 文件。
